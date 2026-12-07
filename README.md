@@ -27,3 +27,14 @@ This project is currently under development.
 Author
 
 Software Engineering Student
+
+## Related GitHub Project
+
+A related project about Alzheimer's disease classification using MRI images and Deep Learning:
+
+Project Link:
+https://github.com/marwamusal/alzheimers-mri-classification
+
+## Purpose
+
+This project is reviewed as a reference for understanding MRI image preprocessing and CNN-based classification.
