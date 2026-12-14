@@ -1,0 +1,19 @@
+name: First GitHub Actions Workflow
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  first-job:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Run Python code
+        run: |
+          python -c "print('Hello! My first GitHub Actions workflow is running.')"
+          python -c "print('Alzheimer MRI project - Workflow completed successfully!')"
