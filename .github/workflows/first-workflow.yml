@@ -1,4 +1,4 @@
-name: First GitHub Actions Workflow
+name: Alzheimer Preprocessing Test
 
 on:
   push:
@@ -6,14 +6,22 @@ on:
   workflow_dispatch:
 
 jobs:
-  first-job:
+  test-preprocessing:
     runs-on: ubuntu-latest
 
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Run Python code
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
         run: |
-          python -c "print('Hello! My first GitHub Actions workflow is running.')"
-          python -c "print('Alzheimer MRI project - Workflow completed successfully!')"
+          pip install -r requirements.txt
+
+      - name: Run preprocessing test
+        run: |
+          python test_preprocessing.py 
